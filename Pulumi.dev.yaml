@@ -1,0 +1,4 @@
+config:
+  cloudflare:accountId: "7cc0b5a3784bd7579b6e6507d825e4d8" # Set your Cloudflare account ID here
+environment:
+  - cloud-accounts/cloudflare-dev-sandbox
