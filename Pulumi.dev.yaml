@@ -1,0 +1,4 @@
+config:
+  cloudflare-workers-ai:accountId: "7cc0b5a3784bd7579b6e6507d825e4d8"
+environment:
+  - cloud-accounts/cloudflare-dev-sandbox
